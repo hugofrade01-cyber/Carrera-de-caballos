@@ -1,6 +1,6 @@
 import random
 import time
-from apuestas import obtener_caballos
+from Apuestas import obtener_caballos
 from interfaz import dibujar_pista
 PROB_TURBO = 0.1
 PROB_TROPIEZO = 0.1
