@@ -4,8 +4,7 @@ MEJORAS = [
     {"nombre": "[Falcon presidencial]", "precio": 50, "bonus": 1},
 ]
 ANCHO = 52
-def obtener_mejoras():
-    return MEJORAS
+
 def mostrar_tienda(saldo):
     print("\n" + "=" * ANCHO)
     print("TIENDA DE MEJORAS".center(ANCHO))
