@@ -52,7 +52,3 @@ def comprar_mejora(saldo, caballo_elegido="tu caballo"):
             return saldo, mejora
         else:
             print("Compra cancelada.")
-def obtener_bonus(mejora):
-    if mejora is None:
-        return 0
-    return mejora["bonus"]
