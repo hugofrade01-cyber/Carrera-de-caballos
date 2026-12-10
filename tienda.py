@@ -19,7 +19,7 @@ def mostrar_tienda(saldo):
     print("=" * ANCHO)
     print("0. Ninguna (no comprar nada)")
 # Usa la variable línea para construír el texto que muestra de cada mejora
-# Y el bucle una línea por cada mejora
+# Y el bucle para sacar una línea por cada mejora
     for i in range(len(MEJORAS)):
         mejora = MEJORAS[i]
         linea = str(i + 1) + ". " + mejora["nombre"].ljust(24)
