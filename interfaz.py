@@ -2,6 +2,8 @@ import os
 TITULO = "SIMULADOR DE CARRERA DE CABALLOS"
 ANCHO = 56
 LARGO_MAXIMO = 40
+# Elimina el contenido anterior de la consola para que
+# la carrera se actualice visualmente en cada turno.
 def limpiar_pantalla():
     if os.name == "nt":
         os.system("cls")
@@ -18,6 +20,8 @@ def calcular_largo(meta):
     if meta > LARGO_MAXIMO:
         return LARGO_MAXIMO
     return meta
+# Convierte la distancia real recorrida por el caballo
+# en una posición visible dentro de la pista.
 def escalar(distancia, meta, largo):
     if distancia > meta:
         distancia = meta
@@ -36,6 +40,8 @@ def obtener_lider(distancias):
             maximo = distancias[nombre]
             lider = nombre
     return lider
+# Determina qué caballo va en primera posición
+# durante la simulación.
 def mostrar_evento(evento):
     if isinstance(evento, list):
         for mensaje in evento:
@@ -52,6 +58,8 @@ def dibujar_pista(distancias, meta, evento=""):
     print(" " * 16 + "|" + "~" * (largo + 1) + "|")
     print("Va en cabeza: " + obtener_lider(distancias))
     mostrar_evento(evento)
+# Muestra el ganador de la carrera y si el jugador
+# ha ganado o perdido su apuesta.
 def mostrar_resultado(ganador, caballo_elegido, premio):
     print("\n" + "=" * ANCHO)
     if ganador == "Empate":
